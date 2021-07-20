@@ -1,4 +1,4 @@
-<img src="https://github.com/board707/DMD_STM32/blob/master/.github/HUB75.png" width="20%" align="left"> </img>
+<img src="https://github.com/board707/DMD_STM32/blob/master/.github/HUB75.png" width="33%" align="left"> </img>
 # Подключение - Монохромные ДМД панели
 ### Работа по каналу SPI - DMD_MonoChrome_SPI.h
 ***DATA CLK SCLK*** пины служат для загрузки данных в ДМД модуль. По назначению соответствуют входам сдвигового регистра DATA, CLOCK и LATCH, поскольку работа ДМД тоже основана на сдвиговых регистрах. В модуле `DMD_MonoChrome_SPI.h` для передачи данных используются линии MOSI и SCK шины SPI, что обуславливает использование строго определенных пинов для линий **DATA** и **CLK**  - A7 A5 в случае SPI(1) или PB15 PB13 для SPI(2), соответственно. Пин **SCLK** можно подключить к любому свободному цифровому пину контроллера. 
@@ -21,11 +21,11 @@
 ```
 Соединение между панелями в прямоугольной матрице может быть выполнено разными способами. Начиная с v0.6 библиотека поддерживает два варианта: CONNECT_NORMAL и CONNECT_ZIGZAG. По умолчанию используется схема NORMAL, в этом варианте вывод изображения на панели самый быстрый. 
 
-<img src="https://github.com/board707/DMD_STM32/blob/master/.github/connect-normal.svg" width="40%" > </img>
+<img src="https://github.com/board707/DMD_STM32/blob/master/.github/connect-normal.svg" width="50%" > </img>
 
  Вариант ZIGZAG позволяет сделать соединения между панелями более короткими, однако требует дополнительного преобразования изображения и не рекомендуются для  динамичных приложений, таких как бегущая строка. Кроме того, учитывайте, что при соединении зигзагом каждый второй ряд панелей оказывается перевернут на 180 градусов, что не подходит для панелей с отражателями над светодиодами.
 
-<img src="https://github.com/board707/DMD_STM32/blob/master/.github/connect-zigzag.svg" width="40%" > </img>
+<img src="https://github.com/board707/DMD_STM32/blob/master/.github/connect-zigzag.svg" width="50%" > </img>
 
 Для выбора схемы соединения панелей используйте инструкцию:
 ```C
