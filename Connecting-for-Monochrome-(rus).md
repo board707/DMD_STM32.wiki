@@ -1,4 +1,4 @@
-<img src="https://github.com/board707/DMD_STM32/blob/master/.github/HUB75.png" width="33%" align="left"> </img>
+<img src="https://github.com/board707/DMD_STM32/blob/master/.github/hub12.svg" width="33%" align="left"> </img>
 # Подключение - Монохромные ДМД панели
 ### Работа по каналу SPI - DMD_MonoChrome_SPI.h
 ***(R)DATA CLK SCLK*** пины служат для загрузки данных в ДМД модуль. По назначению соответствуют входам сдвигового регистра DATA, CLOCK и LATCH, поскольку работа ДМД тоже основана на сдвиговых регистрах. В модуле `DMD_MonoChrome_SPI.h` для передачи данных используются линии MOSI и SCK шины SPI, что обуславливает использование строго определенных пинов для линий **DATA** и **CLK**  - A7 A5 в случае SPI(1) или PB15 PB13 для SPI(2), соответственно. Пин **SCLK** можно подключить к любому свободному цифровому пину контроллера. 
