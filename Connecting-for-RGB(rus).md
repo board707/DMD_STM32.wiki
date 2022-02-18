@@ -1,4 +1,4 @@
-<img src="https://github.com/board707/DMD_STM32/blob/master/.github/hub75.svg" width="33%" align="left"> </img>
+<img src="https://github.com/board707/DMD_STM32/blob/old-V1/.github/hub75.svg" width="33%" align="left"> </img>
 
 # Подключение - RGB 
 
