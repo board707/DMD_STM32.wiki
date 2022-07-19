@@ -27,7 +27,7 @@ For **LAT**, any output pin can be selected The **GND** pin of the panel connect
 
 ### Connections between the modules
 
-The connection of RGB matrices is completely similar to the connection of monochrome panels. The CONNECT_NORMAL and CONNECT_ZIGZAG modes are supported. See [Connections - Monochrome.](https://github.com/board707/DMD_STM32/wiki/Connecting-for-Monochrome)
+The connection of RGB matrices is completely similar to the connection of monochrome panels. The CONNECT_NORMAL and CONNECT_ZIGZAG modes are supported. See [Connections - Monochrome.](https://github.com/board707/DMD_STM32/wiki/Connections---Monochrome#connecting-more-than-one-panel)
 
 
 ### Two-color RedGreen panels and similar (HUB08)
