@@ -44,4 +44,4 @@ DMD_Monochrome_Parallel dmd(DMD_PIN_A, DMD_PIN_B, DMD_PIN_nOE, DMD_PIN_SCLK, pin
 ***Note! All those pins must be selected from lower byte of same port!*** so it should be selected from the ranges A0-A7 or B0-B7. Thus, the maximum number of horizontal rows with this scheme is 7. ZIGZAG mode is not supported
 > Since version v0.7.0, it became possible to select the lower or upper byte of the port for the CLK and DATA signals. However, note that all the pins of the list must still be located in the same byte. To select pins in the upper half of the port, uncomment the USE_UPPER_8BIT setting in DMD_Config.h.
 
-See also: [Connection - RGB panels](https://github.com/board707/DMD_STM32/wiki/Connecting-for-RGB)
+See also: [Connection - RGB panels](https://github.com/board707/DMD_STM32/wiki/Connections---RGB)
