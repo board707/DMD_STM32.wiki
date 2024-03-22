@@ -9,7 +9,7 @@ LED matrix connections can be quite complex. Some signals must use of specific p
 
 `uint8_t custom_rgbpins[] = { PA15, PA0,PA1,PA2,PA3,PA4,PA5 }; // CLK, R0, G0, B0, R1, G1, B1`
 
-_STM32:_ All these pins must be selected on the one port of the microcontroller, for example, all PAx or all PBx. On `STM32F4`, additionally, when using the `COLOR_4BITS` mode, only pins `PA0-PA5` can be used.
+_STM32:_ All these pins must be selected on the one port of the microcontroller, for example, all PAx or all PBx. Additionally, when using the `COLOR_4BITS`and `COLOR_1BITS` modes, only pins `PA0-PA5` can be used.
 
 _RP2040:_ The CLK pin can be any GPIO, R0-B1 pin numbers must be consecutive in ascending order.
 
@@ -25,7 +25,7 @@ _RP2040:_ A B C D E pin numbers must be consecutive in ascending order.
 
 > Starting from version 0.6.11 it is possible to select other timers for OE: eg. TIM4, outputs PB6 PB7 PB8 .
 
-For **LAT**, any output pin can be selected The **GND** pin of the panel connector must be connected to the corresponding pin of the microcontroller.
+For **LAT/SCLK**, any output pin can be selected The **GND** pin of the panel connector must be connected to the corresponding pin of the microcontroller.
 
 > If the cable between the controller and the first panel is longer than 20-30cm, it is recommended to use a logic level converter between 3.3v and 5v.
 
