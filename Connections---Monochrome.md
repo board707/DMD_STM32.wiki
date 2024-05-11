@@ -6,7 +6,7 @@
 
 ***OE*** (Output Enable) – used to turn the LEDs on and off. By applying a PWM signal to this input, you can control the brightness of the panels. By default, the library uses the TIM3 timer to generate PWM, so for OE should be selected one of the timer outputs - pins (PB0 or PB1), as well as A6 A7 if the SPI (1) channel is not enabled.
 
-***A B – swithes.*** Only a quarter of the panel is powered at any one time. Quickly switching between parts, get the effect of the full image. Level combinations on pins A B allow to select which of the 4 parts is currently highlighted. For these pins, you can use any GPIOs.
+***A B – switches.*** Only a quarter of the panel is powered at any one time. Quickly switching between parts, get the effect of the full image. Level combinations on pins A B allow to select which of the 4 parts is currently highlighted. For these pins, you can use any GPIOs.
 
 **GND** just connect one, they are all connected on the panel. Pins marked NC are not used and may not be connected anywhere.
 > If the cable between the controller and the first panel is longer than 20-30cm, it is recommended to use a logic level converter between 3.3v and 5v.
@@ -14,7 +14,7 @@
 Limitations - I'm not entirely sure, but the following pins are not recommended: PB3/PB4 (JTAG), PA11/PA12 (USB D+ D-)
 
 ### Connecting more than one panel
-Each panel has two connectors, usally marked as INPUT and OUTPUT, which allows you to connect panels in chains. Physically the panels can only connect linearly, but logically the controller can be told to treat a chain of 6 panels as a 3x2 rectangular matrix. To do this, use the macros at the beginning of the code:
+Each panel has two connectors, usually marked as INPUT and OUTPUT, which allows you to connect panels in chains. Physically the panels can only connect linearly, but logically the controller can be told to treat a chain of 6 panels as a 3x2 rectangular matrix. To do this, use the macros at the beginning of the code:
 ```C
 #define DISPLAYS_ACROSS 3    // number of panels in X axis
 #define DISPLAYS_DOWN 2      // and Y axis
@@ -46,4 +46,3 @@ DMD_Monochrome_Parallel dmd(DMD_PIN_A, DMD_PIN_B, DMD_PIN_nOE, DMD_PIN_SCLK, pin
 
 See also: [Connection - RGB panels](https://github.com/board707/DMD_STM32/wiki/Connections---RGB)
 
-[DMD_RGB](Connections---RGB#two-color-redgreen-panels-and-similar-hub08)
