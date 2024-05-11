@@ -292,8 +292,7 @@ void setup() {
   dmd.drawStringX(0, 15, str, &multicolor);
 }
 ```
-
-<img src="img/dmd_multicolor_small.jpg" style="text-align: center" />
+<img src="img/dmd_multicolor_small.jpg" align="center" > </img>
 
 ### How to scroll
 

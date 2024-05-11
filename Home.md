@@ -1,3 +1,5 @@
+<img src="img/Color_background2.jpg" width="25%" align="right"> </img>
+
 # Welcome to the DMD_STM32 wiki!
 
 ## Quick start guide 
@@ -25,13 +27,13 @@
 * [RGB panels](Connections---RGB)
 * Russian translations
 
-<details>
-<summary>Click here to view</summary>
+    <details>
+    <summary>Click here to view</summary>
 
-    * [Соединение Монохромных матриц](https://github.com/board707/DMD_STM32/wiki/Connecting-for-Monochrome-(rus))
-    * [Соединение RGB панелей](https://github.com/board707/DMD_STM32/wiki/Connecting-for-RGB(rus))
+    * [Соединение Монохромных матриц](Connecting-for-Monochrome-(rus))
+    * [Соединение RGB панелей](Connecting-for-RGB(rus))
 
-</details>
+    </details>
 
 ## API Reference
 
