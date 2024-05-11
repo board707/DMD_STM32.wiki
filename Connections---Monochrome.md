@@ -45,3 +45,5 @@ DMD_Monochrome_Parallel dmd(DMD_PIN_A, DMD_PIN_B, DMD_PIN_nOE, DMD_PIN_SCLK, pin
 > Since version v0.7.0, it became possible to select the lower or upper byte of the port for the CLK and DATA signals. However, note that all the pins of the list must still be located in the same byte. To select pins in the upper half of the port, uncomment the USE_UPPER_8BIT setting in DMD_Config.h.
 
 See also: [Connection - RGB panels](https://github.com/board707/DMD_STM32/wiki/Connections---RGB)
+
+[DMD_RGB](Connections---RGB#two-color-redgreen-panels-and-similar-hub08)
