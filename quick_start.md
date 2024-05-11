@@ -52,7 +52,7 @@ There are two ways to install the library:
 
 * **Monochrome panels:** The library primarily intended to work on P10 32x16 Monochrome panels with HUB12 interface. Other types of Monochrome panels are quite rare and not tested with the library.
 * **RGB panels:** The code works with most RGB HUB75 panels with line scanning drivers. Panels of almost any size, scanning and multiplexing type can be used. All these are configured by "matrix pattern" - a strings of digits, represents a key characteristics of given panel. More information about [matrix patterns][patterns] you can found in wiki.The library does provide to users a rich set of predefined matrix patterns. Full list of implemented patterns see in `DMD_Panel_Templates.h` file. If you haven't found a suitable pattern for your matrix, please feel free to open an issue using [template][new-panel-template].  
-Using panels with a drivers with internal memory (S-PWM, EPWM types) is a difficult case; although the classes for some such drivers are implemented (FM6126a, FM6353, FM6363) in the library, as a general rule S-PWM drivers are not supported. You can found a table of known supported and unsupported drivers in the [wiki][led-drivers].
+Using panels with a drivers with internal memory (S-PWM, EPWM types) is a difficult case; although the classes for some such drivers are implemented (FM6126a, FM6353, FM6363) in the library, as a general rule S-PWM drivers are not supported. You can found a table of known supported and unsupported drivers in the [wiki/Led drivers][led-drivers] section.
 
 
 ## How to start
@@ -62,7 +62,7 @@ When using the library for the first time, I recommend connect the pins and use 
 
 ### Using Monochrome panels
 
-<details>
+<details open>
 <summary>Click here to view</summary>
     
 #### Include files
@@ -151,7 +151,7 @@ Congratulations! Setup is complete. See the "Use cases" section and example dire
 
 ### Using RGB panels
 
-<details>
+<details open>
 <summary>Click here to view</summary>
 
 #### Include files
