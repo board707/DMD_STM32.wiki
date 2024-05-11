@@ -38,3 +38,5 @@ The connection of RGB matrices is completely similar to the connection of monoch
 ### Two-color RedGreen panels and similar (HUB08)
 
 Two-color panels, as a rule, have a HUB08 connector with a different pin arrangement. Except for this, their connection is similar to the connection of RGB panels. Pins not used in two-color panels (for example, blue B0 B1 pins in a Red-Green matrix) must still be assigned when initializing the dmd object. They do not need to be connected to the matrix, but they should not be used in program for anything else. As initialize dmd object when working with two-color matrices, you should select a template for RGB matrices with a color depth of 1 bit.
+
+[DMD_RGB](#dmd_rgbh)
