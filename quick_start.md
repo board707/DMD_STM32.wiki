@@ -514,9 +514,9 @@ void loop() {
 
 [releases]: https://github.com/board707/DMD_STM32/releases
 [new-panel-template]: https://github.com/board707/DMD_STM32/issues/new?assignees=&labels=&projects=&template=add-a-new-panel-template.md&title=Add+a+new+panel
-[patterns]: Reference.md#appendix-a
-[api-reference]: Reference.md
-[led-drivers]: Led_drivers.md
+[patterns]: Reference#appendix-a
+[api-reference]: Reference
+[led-drivers]: Led_drivers
 [connections-mono]: https://github.com/board707/DMD_STM32/wiki/Connections---Monochrome
 [connections-rgb]: https://github.com/board707/DMD_STM32/wiki/Connections---RGB
 
