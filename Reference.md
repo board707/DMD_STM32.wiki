@@ -21,15 +21,13 @@ The main DMD class contains a graphic interface functions, inherited from Adafru
 User interfaces to led panels hardware are grouped on the second level (the bluish headers). In some cases of specific RGB panels user would need to use a specialized RGB drivers like `DMD_RGB_FM6363` (violet headers). 
 
 ### Select correct DMD object type 
-<details open>
-<summary>Click here to view</summary>
     
 * Monochrome panels - you have to use `DMD_MonoChrome_SPI` or `DMD_Monochrome_Parallel` class, depending of the connection mode. 
 * RGB panels with BINARY or DIRECT mux - needs the `DMD_RGB` type.
 * RGB panels with SHIFT_REGISTER mux - use the `DMD_RGB_SHIFTREG_ABC` class.
 * Panels with FM6126 drivers - use `DMD_RGB_FM6126` type.
 * Panels with FM6353/6363 drivers - use  `DMD_RGB_FM6353` or `DMD_RGB_FM6363` respectively.
-</details>  
+ 
 
 
 ## API Methods
@@ -194,8 +192,7 @@ Set marquee foreground and background colors.
 ## Appendix A
 ### About matrix patterns (only for HUB75 RGB panels) 
 
-<details open>
-<summary>Click here to view</summary>
+
 To create correct DMD_RGB class instance, you have to choose a proper template parameters - the matrix type and color mode. There are a lot of types of HUB75 panels exists with different sizes, multiplexing and pixel mappings. All these are configured by "matrix pattern" - a strings of digits, represents a key characteristics of given panel. 
 
 There are two types of matrix patterns - standard and extended. The standard pattern can be used to setup of any supported panel and has a structure as follows:
@@ -219,4 +216,3 @@ Full list of implemented patterns see in `DMD_Panel_Templates.h` file. If you ha
 
 As for the color mode, I recommend choosing `COLOR_4BITS_Packed` mode if you using a STM32F1 based board, and `COLOR_4BITS` for STM32F4 and RP 2040 boards.
 
-</details>

@@ -62,8 +62,6 @@ When using the library for the first time, I recommend connect the pins and use 
 
 ### Using Monochrome panels
 
-<details open>
-<summary>Click here to view</summary>
     
 #### Include files
 
@@ -147,12 +145,9 @@ somewhere in `setup()`.
 
 Congratulations! Setup is complete. See the "Use cases" section and example directory to view how to work with DMD Led panels in your code. 
  
-</details>  
 
 ### Using RGB panels
 
-<details open>
-<summary>Click here to view</summary>
 
 #### Include files
 
@@ -221,8 +216,7 @@ somewhere in `setup()`.
 
 Congratulations! Setup is complete. See the "Use cases" section and example directory to view how to work with DMD Led panels in your code. 
  
-</details>  
-
+ 
 ## Examples
 
 All examples in this section are not a stand-alone sketches, but only a code snippets.
