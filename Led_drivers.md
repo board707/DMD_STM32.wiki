@@ -12,7 +12,7 @@
 | TC4538  | 138? | Fuman | yes | ![][s3]  | DMD_RGB |  [issue 79](https://github.com/board707/DMD_STM32/issues/79)  |
 | SM5158  | 595 | [SunMoon Micro][SunMoon] | - | ![][s6] | DMD_SHIFTREG | [issue 104](https://github.com/board707/DMD_STM32/issues/104) |
 | SM5166  | 138 | [SunMoon Micro][SunMoon] | yes | ![][s6] | DMD_RGB | my 128x64/s32 FM6353 panel, Foxjone 64x32/s8 panel |
-| SM5266  | 595 ? | [SunMoon Micro][SunMoon] | yes |  ![][s3] | - | [Arduino.ru](https://forum.arduino.ru/t/dmd-stm32-biblioteka-dmd-matricz-dlya-stm32-i-rp2040/8573/225?u=b707) | 
+| SM5266  | DE-595 | [SunMoon Micro][SunMoon] | yes |  ![][s0] | - | [ESP32-HUB75-MatrixPanel-DMA/issues/164](https://github.com/mrfaptastic/ESP32-HUB75-MatrixPanel-DMA/issues/164) | 
 | SM5368  | 595 | [SunMoon Micro][SunMoon] | yes | ![][s6] | DMD_SHIFTREG | [Arduino.ru](https://forum.arduino.ru/t/dmd-stm32-biblioteka-dmd-matricz-dlya-stm32-i-rp2040/8573/250?u=b707) | 
 | RT5957  | 595 | Raffar Corp. | yes | ![][s4] | - | [ESP32-HUB75-MatrixPanel-DMA/issues/121](https://github.com/mrfaptastic/ESP32-HUB75-MatrixPanel-DMA/issues/121) | 
 | TC7258 | 138 | Fuman | yes | ![][s6] | DMD_RGB | my 64x32/s16 panel |
