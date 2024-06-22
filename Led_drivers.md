@@ -45,6 +45,7 @@
 | FM6126 | dual latch/config | Fuman | yes | ![][s6] | DMD_FM6126 | my 64x32/s16 FM6126 panel |
 | FM6353 | s-PWM | Fuman | yes | ![][s6] | DMD_FM6353 | my 128x64/s32 FM6353 panel |
 | FM6363 | s-PWM | Fuman | yes | ![][s6] | DMD_FM6363 | my 64x32/s16 FM6363 panel |
+| SC6616 | standard | Silan | yes | ![][s6] | DMD_RGB | my 64x32/s16 SC6616s panel |
 
 
 ### Legend:
