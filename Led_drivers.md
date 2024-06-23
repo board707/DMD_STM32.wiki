@@ -32,7 +32,7 @@
 | ICN2038   |   dual latch/config  | [Chipone][Chipone]  | yes  | ![][s6] | DMD_RGB | my 64x32/s16 panel | 
 | ICN2045   |   dual latch/config  | [Chipone][Chipone]   | -  | ![][s1] | - | [Chipone](https://www.chiponeic.com/qydt/363) |   
 | SM16206  | standard | [SunMoon Micro][SunMoon] | yes | ![][s4]  | - | [Arduino.ru](https://forum.arduino.ru/t/dmd-stm32-biblioteka-dmd-matricz-dlya-stm32-i-rp2040/8573/225?u=b707) | 
-| SM16127  | S-PWM ? | [SunMoon Micro][SunMoon] | - | ![][s1]  | - | - | 
+| SM16127  | S-PWM ? | [SunMoon Micro][SunMoon] | - | ![][s0]  | - | - | 
 | SM16207  | standard | [SunMoon Micro][SunMoon] | yes | ![][s6] | DMD_RGB | LNikon 40x20/s5 panel | 
 | SM16208  | standard | [SunMoon Micro][SunMoon] | yes | ![][s6] | DMD_RGB | [Arduino.ru](https://forum.arduino.ru/t/dmd-stm32-biblioteka-dmd-matricz-dlya-stm32-i-rp2040/8573/250?u=b707) | 
 | SM16227  | dual latch/config | [SunMoon Micro][SunMoon] | yes | ![][s6] | DMD_RGB | LNikon 80x40/s10 panel | 
