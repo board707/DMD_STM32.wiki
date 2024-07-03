@@ -130,6 +130,28 @@ This section contains names of related chips, found on manufacturer's sites and 
         6353, 6356, 6363, 6555, 6565, 6569
 </details>
 
+### Ledsic
+
+<details>
+<summary>Click here to view</summary>
+
+* [Multiplexers](https://www.ledsic.com.cn/product?2) 
+
+    * Type DE-595:  
+        9735
+
+    * Type 595:  
+        9736, 9737, 9739
+
+* [LED Drivers](https://www.ledsic.com.cn/product?1)
+
+    * Standard:   
+       
+
+    * PWM:    
+        9929, 9930, 9931, 9935, 9936, 9937, 9956
+</details>
+
 [s6]: img/tested6_icon.jpg "Fully tested"
 [s5]: img/tested5_icon.jpg "Tested"
 [s4]: img/ndata4_icon.jpg "Supposed to work"
