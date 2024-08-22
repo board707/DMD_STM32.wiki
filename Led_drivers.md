@@ -31,6 +31,7 @@
 | ICN2037   |   standard  | [Chipone][Chipone]  | yes  | ![][s6] | DMD_RGB | Foxjone 64x32/s8 panel |   
 | ICN2038   |   dual latch/config  | [Chipone][Chipone]  | yes  | ![][s6] | DMD_RGB | my 64x32/s16 panel | 
 | ICN2045   |   dual latch/config  | [Chipone][Chipone]   | -  | ![][s1] | - | [Chipone](https://www.chiponeic.com/qydt/363) |   
+| ICDN2153   |   S-PWM  | [Chipone][Chipone]   | -  | ![][s6] |  DMD_FM6353 | Compatible with FM6353 code | 
 | SM16127  | S-PWM ? | [SunMoon Micro][SunMoon] | - | ![][s0]  | - | - | 
 | SM16169  | SM-PWM | [SunMoon Micro][SunMoon] | - | ![][s0]  | - | - | 
 | SM16206  | standard | [SunMoon Micro][SunMoon] | yes | ![][s4]  | - | [Arduino.ru](https://forum.arduino.ru/t/dmd-stm32-biblioteka-dmd-matricz-dlya-stm32-i-rp2040/8573/225?u=b707) | 
