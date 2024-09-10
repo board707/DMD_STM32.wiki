@@ -38,6 +38,7 @@
 | SM16207  | standard | [SunMoon Micro][SunMoon] | yes | ![][s6] | DMD_RGB | LNikon 40x20/s5 panel | 
 | SM16208  | standard | [SunMoon Micro][SunMoon] | yes | ![][s6] | DMD_RGB | [Arduino.ru](https://forum.arduino.ru/t/dmd-stm32-biblioteka-dmd-matricz-dlya-stm32-i-rp2040/8573/250?u=b707) | 
 | SM16227  | dual latch/config | [SunMoon Micro][SunMoon] | yes | ![][s6] | DMD_RGB | LNikon 80x40/s10 panel | 
+| SM16237  | dual latch/config | [SunMoon Micro][SunMoon] | yes | ![][s6] | DMD_RGB | my 128x64/s32 panel | 
 | SM16306  | standard | [SunMoon Micro][SunMoon] | yes | ![][s6] | DMD_RGB | [Arduino.ru](https://forum.arduino.ru/t/dmd-stm32-biblioteka-dmd-matricz-dlya-stm32-i-rp2040/8573/423?u=b707) |
 | SM16380  | SM-PWM | [SunMoon Micro][SunMoon] | yes | ![][s0] | - | [issue 82](https://github.com/board707/DMD_STM32/issues/82) |
 | DP5124 | standard | [Depuw][Depuw] | - | ![][s6] | DMD_RGB | [issue 83](https://github.com/board707/DMD_STM32/issues/83) |
