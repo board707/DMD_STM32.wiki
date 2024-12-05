@@ -158,6 +158,13 @@ This section contains names of related chips, found on manufacturer's sites and 
         9929, 9930, 9931, 9935, 9936, 9937, 9956
 </details>
 
+
+***
+
+(C) 2024 board707
+
+This table is a part of [DMD_STM32](https://github.com/board707/DMD_STM32) library. If you found this info helpful, do not forget to star my repository.
+
 [s6]: img/tested6_icon.jpg "Fully tested"
 [s5]: img/tested5_icon.jpg "Tested"
 [s4]: img/ndata4_icon.jpg "Supposed to work"
