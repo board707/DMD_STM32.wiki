@@ -45,7 +45,7 @@
 | SM16380  | SM-PWM | [SunMoon Micro][SunMoon] | yes | ![][s0] | - | [issue 82](https://github.com/board707/DMD_STM32/issues/82) |
 | DP5124 | standard | [Depuw][Depuw] | - | ![][s6] | DMD_RGB | [issue 83](https://github.com/board707/DMD_STM32/issues/83) |
 | DP5125 | standard | [Depuw][Depuw] | - | ![][s6] | DMD_RGB | [issue 23](https://github.com/board707/DMD_STM32/issues/23) |
-| DP5135 | standard | [Depuw][Depuw] | - | ![][s6] | DMD_RGB | [issue 125](https://github.com/board707/DMD_STM32/issues/125) |
+| DP5135 | standard | [Depuw][Depuw] | - | ![][s6] | DMD_RGB | [issue 125](https://github.com/board707/DMD_STM32/issues/125), [issue 145](https://github.com/board707/DMD_STM32/issues/145) |
 | RUL6024 | S-PWM ? | ? | - | ![][s0] | - | ESP32-HUB75-MatrixPanel-DMA/issues/525 |
 | FM6124 | standard | Fuman | yes | ![][s6] | DMD_RGB | my 64x64/s32 panel | 
 | TC5020 | standard | Fuman | yes | ![][s6] | DMD_RGB | my 32x16/s8 panel | 
