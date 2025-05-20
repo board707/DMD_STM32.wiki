@@ -1,5 +1,5 @@
 ## General
-* [[Home|Documentation-for-DMD_STM32-library]]
+* [[Home|Home]]
 ## Working with library
 * [[Quick start guide|quick_start]]
     * [[Installation|quick_start#installation]]
