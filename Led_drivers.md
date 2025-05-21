@@ -21,6 +21,7 @@
 | TC7262 | 138 | Fuman | yes |![][s6] | DMD_RGB | [issue 80](https://github.com/board707/DMD_STM32/issues/80)  |
 | TC7263 | 138 | Fuman | - | ![][s4] | DMD_RGB | - |
 | TC7558 | 595 | Fuman | yes | ![][s4] | - | [ESP32-HUB75-MatrixPanel-DMA/issues/448](https://github.com/mrfaptastic/ESP32-HUB75-MatrixPanel-DMA/issues/448) |
+| TC7559 | 595 | Fuman | yes | ![][s4] | - | [hzeller/rpi-rgb-led-matrix/issues/1789](https://github.com/hzeller/rpi-rgb-led-matrix/issues/1789) |
 
 
 
