@@ -165,7 +165,9 @@ This section contains names of related chips, found on manufacturer's sites and 
 
 (C) 2024 board707
 
-This table is a part of [DMD_STM32](https://github.com/board707/DMD_STM32) library. If you found this info helpful, do not forget to star my repository.
+This table is a part of [DMD_STM32](https://github.com/board707/DMD_STM32) library. 
+
+If you find any inaccuracies in this table, please let me know in the issue or discussion section. If you have experience using LED panels with chips that are not in the table, I would appreciate the information.
 
 [s6]: img/tested6_icon.jpg "Fully tested"
 [s5]: img/tested5_icon.jpg "Tested"
