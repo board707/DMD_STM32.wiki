@@ -17,12 +17,12 @@
 | SM5368  | 595 | [SunMoon Micro][SunMoon] | yes | ![][s6] | DMD_SHIFTREG | [Arduino.ru](https://forum.arduino.ru/t/dmd-stm32-biblioteka-dmd-matricz-dlya-stm32-i-rp2040/8573/250?u=b707) | 
 | VB5628  | 138 | [Suzhou Caigen IC Co.][VBase] | - | ![][s4] | - | [ESP32-HUB75-MatrixPanel-DMA/issues/645](https://github.com/mrfaptastic/ESP32-HUB75-MatrixPanel-DMA/issues/645) | 
 | VB5658  | 595 | [Suzhou Caigen IC Co.][VBase] | - | ![][s4] | - | - | 
-| RT5957  | 595 | Raffar Corp. | yes | ![][s4] | - | [ESP32-HUB75-MatrixPanel-DMA/issues/121](https://github.com/mrfaptastic/ESP32-HUB75-MatrixPanel-DMA/issues/121) | 
+| RT5957  | 595 | Raffar Corp. | yes | ![][s4] | DMD_SHIFTREG | [ESP32-HUB75-MatrixPanel-DMA/issues/121](https://github.com/mrfaptastic/ESP32-HUB75-MatrixPanel-DMA/issues/121) | 
 | TC7258 | 138 | Fuman | yes | ![][s6] | DMD_RGB | my 64x32/s16 panel |
 | TC7262 | 138 | Fuman | yes |![][s6] | DMD_RGB | [issue 80](https://github.com/board707/DMD_STM32/issues/80)  |
 | TC7263 | 138 | Fuman | - | ![][s4] | DMD_RGB | - |
-| TC7558 | 595 | Fuman | yes | ![][s4] | - | [ESP32-HUB75-MatrixPanel-DMA/issues/448](https://github.com/mrfaptastic/ESP32-HUB75-MatrixPanel-DMA/issues/448) |
-| TC7559 | 595 | Fuman | yes | ![][s6] | - | [ESP32-HUB75-MatrixPanel-DMA/issues/806](https://github.com/mrfaptastic/ESP32-HUB75-MatrixPanel-DMA/issues/806) |
+| TC7558 | 595 | Fuman | yes | ![][s4] | DMD_SHIFTREG | [ESP32-HUB75-MatrixPanel-DMA/issues/448](https://github.com/mrfaptastic/ESP32-HUB75-MatrixPanel-DMA/issues/448) |
+| TC7559 | 595 | Fuman | yes | ![][s6] | DMD_SHIFTREG | [ESP32-HUB75-MatrixPanel-DMA/issues/806](https://github.com/mrfaptastic/ESP32-HUB75-MatrixPanel-DMA/issues/806) |
 
 
 
