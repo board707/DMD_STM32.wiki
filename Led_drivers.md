@@ -55,6 +55,7 @@
 | FM6353 | s-PWM | Fuman | yes | ![][s6] | DMD_FM6353 | my 128x64/s32 FM6353 panel |
 | FM6363 | s-PWM | Fuman | yes | ![][s6] | DMD_FM6363 | my 64x32/s16 FM6363 panel |
 | SC6616 | standard | Silan | yes | ![][s6] | DMD_RGB | my 64x32/s16 SC6616s panel |
+| MY9868 | standard | My-Semi | yes | ![][s5] | DMD_RGB | [ESP32-HUB75-MatrixPanel-DMA/issues/835](https://github.com/mrfaptastic/ESP32-HUB75-MatrixPanel-DMA/issues/835) |
 
 
 ### Legend:
