@@ -35,6 +35,7 @@
 | ICN2037   |   standard  | [Chipone][Chipone]  | yes  | ![][s6] | DMD_RGB | Foxjone 64x32/s8 panel |   
 | ICN2038   |   dual latch/config  | [Chipone][Chipone]  | yes  | ![][s6] | DMD_RGB | my 64x32/s16 panel | 
 | ICN2045   |   dual latch/config  | [Chipone][Chipone]   | -  | ![][s1] | - | [Chipone](https://www.chiponeic.com/qydt/363) |   
+| ICN2055   |   S-PWM  | [Chipone][Chipone]   | -  | ![][s1] | - | my 128x64/s32 panel |  
 | ICDN2153   |   S-PWM  | [Chipone][Chipone]   | -  | ![][s6] |  DMD_FM6353 | Compatible with FM6353 code | 
 | SM16127  | S-PWM ? | [SunMoon Micro][SunMoon] | - | ![][s0]  | - | - | 
 | SM16169  | SM-PWM | [SunMoon Micro][SunMoon] | - | ![][s0]  | - | - | 
@@ -45,12 +46,12 @@
 | SM16237  | dual latch/config | [SunMoon Micro][SunMoon] | yes | ![][s6] | DMD_RGB | my 128x64/s32 panel | 
 | SM16306  | standard | [SunMoon Micro][SunMoon] | yes | ![][s6] | DMD_RGB | [Arduino.ru](https://forum.arduino.ru/t/dmd-stm32-biblioteka-dmd-matricz-dlya-stm32-i-rp2040/8573/423?u=b707) |
 | SM16380  | SM-PWM | [SunMoon Micro][SunMoon] | yes | ![][s0] | - | [issue 82](https://github.com/board707/DMD_STM32/issues/82) |
+| TC5020 | standard | Fuman | yes | ![][s6] | DMD_RGB | my 32x16/s8 panel | 
 | DP5124 | standard | [Depuw][Depuw] | - | ![][s6] | DMD_RGB | [issue 83](https://github.com/board707/DMD_STM32/issues/83) |
 | DP5125 | standard | [Depuw][Depuw] | - | ![][s6] | DMD_RGB | [issue 23](https://github.com/board707/DMD_STM32/issues/23) |
 | DP5135 | standard | [Depuw][Depuw] | - | ![][s6] | DMD_RGB | [issue 125](https://github.com/board707/DMD_STM32/issues/125), [issue 145](https://github.com/board707/DMD_STM32/issues/145) |
 | RUL6024 | dual latch/config | ? | - | ![][s6] | DMD_FM6126 | Compatible with FM6126 code |
 | FM6124 | standard | Fuman | yes | ![][s6] | DMD_RGB | my 64x64/s32 panel | 
-| TC5020 | standard | Fuman | yes | ![][s6] | DMD_RGB | my 32x16/s8 panel | 
 | FM6126 | dual latch/config | Fuman | yes | ![][s6] | DMD_FM6126 | my 64x32/s16 FM6126 panel |
 | FM6353 | s-PWM | Fuman | yes | ![][s6] | DMD_FM6353 | my 128x64/s32 FM6353 panel |
 | FM6363 | s-PWM | Fuman | yes | ![][s6] | DMD_FM6363 | my 64x32/s16 FM6363 panel |
