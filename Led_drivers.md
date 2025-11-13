@@ -19,6 +19,7 @@
 | VB5658  | 595 | [Suzhou Caigen IC Co.][VBase] | - | ![][s4] | - | - | 
 | RT5957  | 595 | Raffar Corp. | yes | ![][s4] | DMD_SHIFTREG | [ESP32-HUB75-MatrixPanel-DMA/issues/121](https://github.com/mrfaptastic/ESP32-HUB75-MatrixPanel-DMA/issues/121) | 
 | TC7258 | 138 | Fuman | yes | ![][s6] | DMD_RGB | my 64x32/s16 panel |
+| TC7260 | 138 | Fuman | yes | ![][s4] | DMD_RGB | - |
 | TC7262 | 138 | Fuman | yes |![][s6] | DMD_RGB | [issue 80](https://github.com/board707/DMD_STM32/issues/80)  |
 | TC7263 | 138 | Fuman | - | ![][s4] | DMD_RGB | - |
 | TC7558 | 595 | Fuman | yes | ![][s4] | DMD_SHIFTREG | [ESP32-HUB75-MatrixPanel-DMA/issues/448](https://github.com/mrfaptastic/ESP32-HUB75-MatrixPanel-DMA/issues/448) |
