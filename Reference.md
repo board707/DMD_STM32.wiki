@@ -119,10 +119,10 @@ User interfaces to led panels hardware are grouped on the second level (the blui
    - MARQUEE_JUSTIFY_ON_RIGHT		- rightmost pixel of the text is on the right end of screen  
    - or returns 0 in any other case 
 
-* *void* **selectFont(** DMD_Font* font **)**  
+* *void* **selectFont(** DMD_Font* font, uint8_t char_spacing = 1 **)**  
   *Parameters*: `DMD_Font*`  
   *Returns*:  
-  Select a font for drawing chars, strings and marquee text.   
+  Select a font for drawing chars, strings and marquee text. Optionally tune horizontal intercharacter spacing in pixels.   
 
 * *int* **charWidth(** const unsigned char letter, byte orientation = 0 **)**  
   *Parameters*: `const unsigned char`  
