@@ -6,10 +6,10 @@
 | 74HC138 | 138 | [Chipone][Chipone] | yes | ![][s6] | DMD_RGB |  LNikon 40x20/s5 panel | 
 | DP32019 | 138 | [Depuw][Depuw] | - | ![][s6] | DMD_RGB | [issue 23](https://github.com/board707/DMD_STM32/issues/23) |
 | DP32020 | 595 | [Depuw][Depuw] | - | ![][s6] | DMD_SHIFTREG | [issue 38](https://github.com/board707/DMD_STM32/issues/38) |
-| ICDN3018 | 595? | [Chipone][Chipone] | yes | ![][s5] | hzeller lib |  [ESP32-HUB75-MatrixPanel-DMA/issues/437](https://github.com/mrfaptastic/ESP32-HUB75-MatrixPanel-DMA/issues/437) |
-| ICN2012 | 138 | [Chipone][Chipone] | yes | ![][s6] | DMD_RGB | my 64x32/s16 FM6126 panel |
-| ICN2013 | 138 | [Chipone][Chipone] | yes | ![][s6] | DMD_RGB | [Arduino.ru](https://forum.arduino.ru/t/dmd-stm32-biblioteka-dmd-matricz-dlya-stm32-i-rp2040/8573/423?u=b707) |
-| ICN2018 | 595 | [Chipone][Chipone] | yes | ![][s4] | DMD_SHIFTREG  | - |
+| ICND3018 | 595? | [Chipone][Chipone] | yes | ![][s5] | hzeller lib |  [ESP32-HUB75-MatrixPanel-DMA/issues/437](https://github.com/mrfaptastic/ESP32-HUB75-MatrixPanel-DMA/issues/437) |
+| ICND2012 | 138 | [Chipone][Chipone] | yes | ![][s6] | DMD_RGB | my 64x32/s16 FM6126 panel |
+| ICND2013 | 138 | [Chipone][Chipone] | yes | ![][s6] | DMD_RGB | [Arduino.ru](https://forum.arduino.ru/t/dmd-stm32-biblioteka-dmd-matricz-dlya-stm32-i-rp2040/8573/423?u=b707) |
+| ICND2018 | 595 | [Chipone][Chipone] | yes | ![][s4] | DMD_SHIFTREG  | - |
 | TC4538  | 138? | Fuman | yes | ![][s3]  | DMD_RGB |  [issue 79](https://github.com/board707/DMD_STM32/issues/79)  |
 | SM5158  | 595 | [SunMoon Micro][SunMoon] | - | ![][s6] | DMD_SHIFTREG | [issue 104](https://github.com/board707/DMD_STM32/issues/104) |
 | SM5166  | 138 | [SunMoon Micro][SunMoon] | yes | ![][s6] | DMD_RGB | my 128x64/s32 FM6353 panel, Foxjone 64x32/s8 panel |
@@ -33,11 +33,11 @@
 | DP3216  | standard | [Depuw][Depuw] | = | ![][s6] | DMD_RGB | [Arduino.ru](https://forum.arduino.ru/t/dmd-stm32-biblioteka-dmd-matricz-dlya-stm32-i-rp2040/8573/250?u=b707) | 
 | DP3264  | S-PWM ? | [Depuw][Depuw] | = | ![][s1] | - | - |
 | DP3364  | S-PWM ? | [Depuw][Depuw] | = | ![][s0]  | - | [issue 91](https://github.com/board707/DMD_STM32/issues/91) |
-| ICN2037   |   standard  | [Chipone][Chipone]  | yes  | ![][s6] | DMD_RGB | Foxjone 64x32/s8 panel |   
-| ICN2038   |   dual latch/config  | [Chipone][Chipone]  | yes  | ![][s6] | DMD_RGB | my 64x32/s16 panel | 
-| ICN2045   |   dual latch/config  | [Chipone][Chipone]   | -  | ![][s1] | - | [Chipone](https://www.chiponeic.com/qydt/363) |   
-| ICN2055   |   S-PWM  | [Chipone][Chipone]   | -  | ![][s1] | - | my 128x64/s32 panel |  
-| ICDN2153   |   S-PWM  | [Chipone][Chipone]   | -  | ![][s6] |  DMD_FM6353 | Compatible with FM6353 code | 
+| ICND2037   |   standard  | [Chipone][Chipone]  | yes  | ![][s6] | DMD_RGB | Foxjone 64x32/s8 panel |   
+| ICND2038   |   dual latch/config  | [Chipone][Chipone]  | yes  | ![][s6] | DMD_RGB | my 64x32/s16 panel | 
+| ICND2045   |   dual latch/config  | [Chipone][Chipone]   | -  | ![][s1] | - | [Chipone](https://www.chiponeic.com/qydt/363) |   
+| ICND2055   |   S-PWM  | [Chipone][Chipone]   | -  | ![][s1] | - | my 128x64/s32 panel |  
+| ICND2153   |   S-PWM  | [Chipone][Chipone]   | -  | ![][s7] |  DMD_FM6353 | Compatible with FM6353 code | 
 | SM16127  | S-PWM ? | [SunMoon Micro][SunMoon] | - | ![][s0]  | - | - | 
 | SM16169  | SM-PWM | [SunMoon Micro][SunMoon] | - | ![][s0]  | - | - | 
 | SM16206  | standard | [SunMoon Micro][SunMoon] | yes | ![][s4]  | - | [Arduino.ru](https://forum.arduino.ru/t/dmd-stm32-biblioteka-dmd-matricz-dlya-stm32-i-rp2040/8573/225?u=b707) | 
@@ -55,8 +55,8 @@
 | FM6047 | dual latch/config | Fuman | yes | ![][s5] | ? | [ESP32-HUB75-MatrixPanel-DMA/issues/836](https://github.com/mrfaptastic/ESP32-HUB75-MatrixPanel-DMA/issues/836) |
 | FM6124 | standard | Fuman | yes | ![][s6] | DMD_RGB | my 64x64/s32 panel | 
 | FM6126 | dual latch/config | Fuman | yes | ![][s6] | DMD_FM6126 | my 64x32/s16 FM6126 panel |
-| FM6353 | s-PWM | Fuman | yes | ![][s6] | DMD_FM6353 | my 128x64/s32 FM6353 panel |
-| FM6363 | s-PWM | Fuman | yes | ![][s6] | DMD_FM6363 | my 64x32/s16 FM6363 panel |
+| FM6353 | s-PWM | Fuman | yes | ![][s7] | DMD_FM6353 | my 128x64/s32 FM6353 panel |
+| FM6363 | s-PWM | Fuman | yes | ![][s7] | DMD_FM6363 | my 64x32/s16 FM6363 panel |
 | SC6616 | standard | Silan | yes | ![][s6] | DMD_RGB | my 64x32/s16 SC6616s panel |
 | MY9868 | standard | My-Semi | yes | ![][s5] | DMD_RGB | [ESP32-HUB75-MatrixPanel-DMA/issues/835](https://github.com/mrfaptastic/ESP32-HUB75-MatrixPanel-DMA/issues/835) |
 
@@ -65,10 +65,11 @@
 
 * ![][s6] - Tested with DMD_STM32 library
 * ![][s5] - Tested with other HUB75 libraries
+* ![][s7] - Experimental PWM driver support, only with DMD_STM32 special code
 * ![][s4] - Supposed to work by datasheet
 * ![][s3] - No data, reported as fail
 * ![][s1] - Supposed to not support by datasheet
-* ![][s0] - Tested as not supported
+* ![][s0] - Confirmed as not compatible
 
 
 
@@ -173,6 +174,8 @@ This table is a part of [DMD_STM32](https://github.com/board707/DMD_STM32) libra
 
 If you find any inaccuracies in this table, please let me know in the issue or discussion section. If you have experience using LED panels with chips that are not in the table, I would appreciate the information.
 
+[s8]: img/dmdstm32_icon.jpg "Only DMD_STM32 library"
+[s7]: img/special7_icon.jpg "Only special code"
 [s6]: img/tested6_icon.jpg "Fully tested"
 [s5]: img/tested5_icon.jpg "Tested"
 [s4]: img/ndata4_icon.jpg "Supposed to work"
