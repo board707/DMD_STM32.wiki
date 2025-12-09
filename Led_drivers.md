@@ -15,6 +15,7 @@
 | SM5166  | 138 | [SunMoon Micro][SunMoon] | yes | ![][s6] | DMD_RGB | my 128x64/s32 FM6353 panel, Foxjone 64x32/s8 panel |
 | SM5266  | DE-595 | [SunMoon Micro][SunMoon] | yes |  ![][s0] | - | [ESP32-HUB75-MatrixPanel-DMA/issues/164](https://github.com/mrfaptastic/ESP32-HUB75-MatrixPanel-DMA/issues/164) | 
 | SM5368  | 595 | [SunMoon Micro][SunMoon] | yes | ![][s6] | DMD_SHIFTREG | [Arduino.ru](https://forum.arduino.ru/t/dmd-stm32-biblioteka-dmd-matricz-dlya-stm32-i-rp2040/8573/250?u=b707) | 
+| MW5566P  | 595 | - | - | ![][s5] | DMD_SHIFTREG | [rpi-rgb-led-matrix.discourse.group](https://rpi-rgb-led-matrix.discourse.group/t/cannot-get-panel-to-display-anything/1156) | 
 | VB5628  | 138 | [Suzhou Caigen IC Co.][VBase] | - | ![][s4] | - | [ESP32-HUB75-MatrixPanel-DMA/issues/645](https://github.com/mrfaptastic/ESP32-HUB75-MatrixPanel-DMA/issues/645) | 
 | VB5658  | 595 | [Suzhou Caigen IC Co.][VBase] | - | ![][s4] | - | - | 
 | RT5957  | 595 | Raffar Corp. | yes | ![][s4] | DMD_SHIFTREG | [ESP32-HUB75-MatrixPanel-DMA/issues/121](https://github.com/mrfaptastic/ESP32-HUB75-MatrixPanel-DMA/issues/121) | 
@@ -31,12 +32,12 @@
 | **ID code** | **Type** | **Brand**   | **Datasheet** | **Status** |  **Lib/Module**   |      **link**      |
 |----------|:----------:|:------------:|:-------------:|:------:|:------------:|:-------------------|
 | DP3216  | standard | [Depuw][Depuw] | = | ![][s6] | DMD_RGB | [Arduino.ru](https://forum.arduino.ru/t/dmd-stm32-biblioteka-dmd-matricz-dlya-stm32-i-rp2040/8573/250?u=b707) | 
-| DP3264  | S-PWM ? | [Depuw][Depuw] | = | ![][s1] | - | - |
-| DP3364  | S-PWM ? | [Depuw][Depuw] | = | ![][s0]  | - | [issue 91](https://github.com/board707/DMD_STM32/issues/91) |
+| DP3264  | S-PWM | [Depuw][Depuw] | yes | ![][s7] | DMD_DP3264 | my 128x64/s16 panel |
+| DP3364  | S-PWM | [Depuw][Depuw] | yes | ![][s0]  | - | [issue 91](https://github.com/board707/DMD_STM32/issues/91) |
 | ICND2037   |   standard  | [Chipone][Chipone]  | yes  | ![][s6] | DMD_RGB | Foxjone 64x32/s8 panel |   
 | ICND2038   |   dual latch/config  | [Chipone][Chipone]  | yes  | ![][s6] | DMD_RGB | my 64x32/s16 panel | 
 | ICND2045   |   dual latch/config  | [Chipone][Chipone]   | -  | ![][s1] | - | [Chipone](https://www.chiponeic.com/qydt/363) |   
-| ICND2055   |   S-PWM  | [Chipone][Chipone]   | -  | ![][s1] | - | my 128x64/s32 panel |  
+| ICND2055   |   S-PWM  | [Chipone][Chipone]   | - | ![][s7] | DMD_ICN2055 | my 128x64/s32 panel |  
 | ICND2153   |   S-PWM  | [Chipone][Chipone]   | -  | ![][s7] |  DMD_FM6353 | Compatible with FM6353 code | 
 | SM16127  | S-PWM ? | [SunMoon Micro][SunMoon] | - | ![][s0]  | - | - | 
 | SM16169  | SM-PWM | [SunMoon Micro][SunMoon] | - | ![][s0]  | - | - | 
@@ -57,6 +58,7 @@
 | FM6126 | dual latch/config | Fuman | yes | ![][s6] | DMD_FM6126 | my 64x32/s16 FM6126 panel |
 | FM6353 | s-PWM | Fuman | yes | ![][s7] | DMD_FM6353 | my 128x64/s32 FM6353 panel |
 | FM6363 | s-PWM | Fuman | yes | ![][s7] | DMD_FM6363 | my 64x32/s16 FM6363 panel |
+| FM6373 | s-PWM | Fuman | yes | ![][s7] | DMD_FM6373 | my 64x32/s8 FM6373 panel |
 | SC6616 | standard | Silan | yes | ![][s6] | DMD_RGB | my 64x32/s16 SC6616s panel |
 | MY9868 | standard | My-Semi | yes | ![][s5] | DMD_RGB | [ESP32-HUB75-MatrixPanel-DMA/issues/835](https://github.com/mrfaptastic/ESP32-HUB75-MatrixPanel-DMA/issues/835) |
 
