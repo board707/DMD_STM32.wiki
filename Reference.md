@@ -23,14 +23,19 @@ User interfaces to led panels hardware are grouped on the second level (the blui
 ### Select correct DMD object type 
     
 * Monochrome panels - you have to use `DMD_MonoChrome_SPI` or `DMD_Monochrome_Parallel` class, depending of the connection mode. 
-* RGB panels with BINARY or DIRECT mux - needs the `DMD_RGB` type.
-* RGB panels with SHIFT_REGISTER mux - use the `DMD_RGB_SHIFTREG_ABC` class.
 * Panels with FM6126 drivers - use `DMD_RGB_FM6126` type.
-* Panels with FM6353/6363 drivers - use  `DMD_RGB_FM6353` or `DMD_RGB_FM6363` respectively.
+* Panels with SPWM drivers - use class for a specific driver, like `DMD_RGB_FM6353` or `DMD_RGB_DP3264`. See `dmd_spwm_panel.ino` example to list all supported SPWM driver classes.
+
+### Choosing type of panel multiplexer (RGB only)
+
+* RGB panels with BINARY or DIRECT mux - multiplexer will be selected by panel template.
+* RGB panels with SHIFT_REGISTER mux - call the `configure_multiplexer` method to switch the multiplex (see below).
  
 
 
 ## API Methods
+
+Corresponds to library version 1.2.4
 
 ### DMD class
   
@@ -131,32 +136,38 @@ User interfaces to led panels hardware are grouped on the second level (the blui
 
 * *uint16_t* **stringWidth(** const char* bChars, uint16_t length = 0, byte orientation = 0 **)**  
   *uint16_t* **stringWidthV(** const char* bChars, uint16_t length = 0 **)**  
- *Returns*: text width in pixels.     
- Return string width in pixels using defined text font. The version `stringWidthV()` is for vertical scrolling.  
+  *Returns*: text width in pixels.     
+  Return string width in pixels using defined text font. The version `stringWidthV()` is for vertical scrolling.  
 
 * *void* **stringBounds(** const char* bChars, uint16_t length, int16_t* w, int16_t* min_y, int16_t* max_y, byte orientation = 0 **)**  
- Calculate string bounds in pixels using selected font and put it to parameters w, min_y, max_y.  
- *Parameters*:  
+  Calculate string bounds in pixels using selected font and put it to parameters w, min_y, max_y.  
+  *Parameters*:  
    - bChars - string data    
    - length - string length      
    - w, min_y, max_y - width and upmost and lowest text points relative to upper left corner of the text.   
    - orientation - horizontal (0) or vertical (1) 
 
 * *void* **disableFastTextShift(** bool shift **)**  
- *Parameters*: `boolean`  
- *Returns*:  
-Default method to scrolling the marquee is shifting of entire screen.  
-Set this flag (true) to avoid this if you need to display more than one string at time.  
+  *Parameters*: `boolean`  
+  *Returns*:  
+  Default method to scrolling the marquee is shifting of entire screen.  
+  Set this flag (true) to avoid this if you need to display more than one string at time.  
 
 * *void* **drawFilledBox(** int x1, int y1, int x2, int y2, uint16_t color **)**  
-Overloaded function to fill the box(rectangle) with selected color. See the Adafruit GFX for detail.  
+  Overloaded function to fill the box(rectangle) with selected color. See the Adafruit GFX for detail.  
 
 ### DMD_RGB
 
 * *void* **init(** uint16_t scan_interval = 200 **)** `RGB mode`  
- *Parameters*: `uint16_t`  
- *Returns*:     
-Init DMD_RGB instance. Unlike the base class, in the DMD_RGB class the meaning of the `init()` parameter has changed - now it is a frames per seconds in Hz. The value is internally limited by length of panel update cycle.   
+  *Parameters*: `uint16_t`  
+  *Returns*:     
+  Init DMD_RGB instance. Unlike the base class, in the DMD_RGB class the meaning of the `init()` parameter has changed - now it is a frames per seconds in Hz. The value is internally limited by length of panel update cycle.   
+
+* *void* **configure_multiplexer(** MUX_TYPE mux **)** `RGB mode`  
+  *Parameters*: `MUX_TYPE` 
+  *Returns*:     
+  Change the multiplexer type to use with current panel. The available options are: `DMD_MUX_TYPE138`(default) `DMD_MUX_TYPE_SHIFTREG`.
+  > Must be called after `dmd.init()`
 
 * *uint16_t* **Color333(** uint8_t r, uint8_t g, uint8_t b **)**  
   *uint16_t* **Color444(** uint8_t r, uint8_t g, uint8_t b **)**  
@@ -214,5 +225,5 @@ The library does provide to users a rich set of predefined matrix patterns. Belo
 
 Full list of implemented patterns see in `DMD_Panel_Templates.h` file. If you haven't found a suitable pattern for your matrix, please feel free to open an issue using [template](https://github.com/board707/DMD_STM32/issues/new?assignees=&labels=&projects=&template=add-a-new-panel-template.md&title=Add+a+new+panel).
 
-As for the color mode, I recommend choosing `COLOR_4BITS_Packed` mode if you using a STM32F1 based board, and `COLOR_4BITS` for STM32F4 and RP 2040 boards.
+As for the color mode, I recommend choosing `COLOR_4BITS_Packed` mode if you using a STM32F1 based board, and `COLOR_4BITS` for STM32F4 and RP 2040/2350 boards.
 

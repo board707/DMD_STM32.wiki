@@ -52,7 +52,8 @@ There are two ways to install the library:
 
 * **Monochrome panels:** The library primarily intended to work on P10 32x16 Monochrome panels with HUB12 interface. Other types of Monochrome panels are quite rare and not tested with the library.
 * **RGB panels:** The code works with most RGB HUB75 panels with line scanning drivers. Panels of almost any size, scanning and multiplexing type can be used. All these are configured by "matrix pattern" - a strings of digits, represents a key characteristics of given panel. More information about [matrix patterns][patterns] you can found in wiki.The library does provide to users a rich set of predefined matrix patterns. Full list of implemented patterns see in `DMD_Panel_Templates.h` file. If you haven't found a suitable pattern for your matrix, please feel free to open an issue using [template][new-panel-template].  
-Using panels with a drivers with internal memory (S-PWM, EPWM types) is a difficult case; although the classes for some such drivers are implemented (FM6126a, FM6353, FM6363) in the library, as a general rule S-PWM drivers are not supported. You can found a table of known supported and unsupported drivers in the [wiki/Led drivers][led-drivers] section.
+Using panels with a drivers with internal memory (S-PWM, EPWM types) is a difficult case. Each model of such a driver has its own protocol, support for which must be added to the library separately. As of release 1.2.4, the library supports six types of PWM drivers:FM6353/6363/6373, DP3564, ICND2153 & ICND2055.
+You can found a table of known supported and unsupported drivers in the [wiki/Led drivers][led-drivers] section.
 
 
 ## How to start
@@ -157,7 +158,7 @@ In order to start using library with RGB panels add the following line at the to
 #include <DMD_RGB.h>
 ```
 
-> In some cases to work with panels equipped with non-standard drivers you may need to include a different headers to work: `DMD_RGB_FM6126a.h` or `DMD_RGB_FM6353.h`. See examples for detail.
+> To work with panels equipped with non-standard drivers you need to include a different headers to work: `DMD_RGB_FM6126a.h` for a FM6126 panels and `DMD_SPWM_Driver.h` for all types of SPWM drivers. See examples for detail.
 
 
 #### Connections
@@ -205,7 +206,9 @@ and create the library object:
 ```cpp
 DMD_RGB <RGB64x32plainS16, COLOR_4BITS> dmd(mux_list, DMD_PIN_nOE, DMD_PIN_SCLK, custom_rgbpins, DISPLAYS_ACROSS, DISPLAYS_DOWN, ENABLE_DUAL_BUFFER);
 ```
-> Working with panel that used a shift_register type (aka 595 type) multiplexer chip, just replace the `DMD_RGB`class to `DMD_RGB_SHIFTREG_ABC` class. Similar to it, when use a panel with a specific drivers FM6126, FM6353 or FM6363 - replace the `DMD_RGB` to `DMD_RGB_FM6126`, `DMD_RGB_FM6353` or `DMD_RGB_FM6363` respectively.
+> When use a panel with a specific drivers FM6126, FM6353, ICN2055 etc.. - replace the `DMD_RGB` to `DMD_RGB_FM6126`, `DMD_RGB_FM6353` or `DMD_RGB_ICN2055` respectively. See `dmd_spwm_panel.ino` example to list all supported DMD driver classes.
+
+> Working with panel that used a shift_register type (aka 595 type) multiplexer chip, you can either replace the `DMD_RGB` class to `DMD_RGB_SHIFTREG_ABC` or (preferably) call a method `dmd.configure_multiplexer(DMD_MUX_TYPE_SHIFTREG)`  in the setup().
 
 After creating an instance of the DMD class, the last thing you need to do before you start working with panels is to initialize the library. Place the line 
 
