@@ -19,6 +19,7 @@
 | VB5628  | 138 | [Suzhou Caigen IC Co.][VBase] | - | ![][s4] | - | [ESP32-HUB75-MatrixPanel-DMA/issues/645](https://github.com/mrfaptastic/ESP32-HUB75-MatrixPanel-DMA/issues/645) | 
 | VB5658  | 595 | [Suzhou Caigen IC Co.][VBase] | - | ![][s4] | - | - | 
 | RT5957  | 595 | Raffar Corp. | yes | ![][s4] | DMD_SHIFTREG | [ESP32-HUB75-MatrixPanel-DMA/issues/121](https://github.com/mrfaptastic/ESP32-HUB75-MatrixPanel-DMA/issues/121) | 
+| HX6016 | 138 | ? | - | ![][s4] | DMD_RGB | [rpi-rgb-led-matrix.discourse.group](https://rpi-rgb-led-matrix.discourse.group/t/p5-1921-64x32-8s/1161) | 
 | TC7258 | 138 | Fuman | yes | ![][s6] | DMD_RGB | my 64x32/s16 panel |
 | TC7260 | 138 | Fuman | yes | ![][s4] | DMD_RGB | - |
 | TC7262 | 138 | Fuman | yes |![][s6] | DMD_RGB | [issue 80](https://github.com/board707/DMD_STM32/issues/80)  |
@@ -172,7 +173,7 @@ This section contains names of related chips, found on manufacturer's sites and 
 
 (C) 2024 board707
 
-This table is a part of [DMD_STM32](https://github.com/board707/DMD_STM32) library. 
+This table is a part of [DMD_STM32](https://github.com/board707/DMD_STM32) library. If you found this info helpful, do not forget to star my repository.
 
 If you find any inaccuracies in this table, please let me know in the issue or discussion section. If you have experience using LED panels with chips that are not in the table, I would appreciate the information.
 
