@@ -29,10 +29,12 @@
 
 
 
-## LED drivers
+## LED drivers 
 | **ID code** | **Type** | **Brand**   | **Datasheet** | **Status** |  **Lib/Module**   |      **link**      |
 |----------|:----------:|:------------:|:-------------:|:------:|:------------:|:-------------------|
 | DP3216  | standard | [Depuw][Depuw] | = | ![][s6] | DMD_RGB | [Arduino.ru](https://forum.arduino.ru/t/dmd-stm32-biblioteka-dmd-matricz-dlya-stm32-i-rp2040/8573/250?u=b707) | 
+| DP3246  |  dual latch/config  | [Depuw][Depuw]  | yes  | ![][s1] | - | [rpi-rgb-ledmatrix discourse group](https://rpi-rgb-led-matrix.discourse.group/t/qiangli-q2-5-128x64-output-is-white-bars/1187) | 
+| DP3153  | S-PWM | [Depuw][Depuw] | yes | ![][s0]  | - | [rpi-rgb-ledmatrix discourse group](https://rpi-rgb-led-matrix.discourse.group/t/qiangli-32x32-p6-panel-with-dp3153s-dp32020a-b-no-output-on-rp2040/1191) |
 | DP3264  | S-PWM | [Depuw][Depuw] | yes | ![][s7] | DMD_DP3264 | my 128x64/s16 panel |
 | DP3364  | S-PWM | [Depuw][Depuw] | yes | ![][s0]  | - | [issue 91](https://github.com/board707/DMD_STM32/issues/91) |
 | ICND2037   |   standard  | [Chipone][Chipone]  | yes  | ![][s6] | DMD_RGB | Foxjone 64x32/s8 panel |   
