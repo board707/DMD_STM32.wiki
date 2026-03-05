@@ -12,6 +12,7 @@
 * [How to start](quick_start#how-to-start)
   * [Using Monochrome panels](quick_start#using-monochrome-panels)
   * [Using RGB panels](quick_start#using-rgb-panels)
+  * [Notes about using SPWM driver classes](quick_start#notes-about-using-spwm-driver-classes)
 
 ## Examples
 
@@ -39,6 +40,8 @@
 
 * [DMD_STM32 Library API](Reference)
 * [About matrix templates](Reference#appendix-a)
+* [Using dual buffering](Reference#appendix-b)
+* [About color modes](Reference#appendix-c)
 * [LED Drivers database](Led_drivers)
 
 

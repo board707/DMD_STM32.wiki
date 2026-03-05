@@ -35,7 +35,7 @@ User interfaces to led panels hardware are grouped on the second level (the blui
 
 ## API Methods
 
-Corresponds to library version 1.2.4
+Corresponds to library version 1.2.7
 
 ### DMD class
   
@@ -62,7 +62,7 @@ Corresponds to library version 1.2.4
 * *void* **setBrightness(** uint8_t level **)**  
   *Parameters*: `uint8_t`  
   *Returns*:  
-  Set panel brightness level in 0-255 range.
+  Set panel brightness level in 0-255 range. (Not applicable to SPWM drivers, use shiftColorBrightnessDown() method.)
 
 * *void* **setConnectScheme(** uint8_t sch **)**  
   *Parameters*: `uint8_t`  
@@ -73,6 +73,11 @@ Corresponds to library version 1.2.4
   *Parameters*: `uint8_t`  
   *Returns*:  
   Rotate the picture in screen. Rotation flag can be any of follows: 0 - 0 degrees(no rotation), 1 - 90 deg, 2- 180, 3 -270.
+
+* *void* **shiftColorBrightnessDown(** uint8_t shift **)**  
+  *Parameters*: `uint8_t`  
+  *Returns*:  
+  Decrease panel brightness level. Increasing the shift parameter by 1 corresponds to a halving of the brightness. See [Notes about using SPWM driver classes](quick_start#notes-about-using-spwm-driver-classes) for details.
 
 * *void* **swapBuffers(** boolean copy **)**  `Dual buffering mode`  
   *Parameters*: `boolean`  
@@ -171,10 +176,11 @@ Corresponds to library version 1.2.4
 
 * *uint16_t* **Color333(** uint8_t r, uint8_t g, uint8_t b **)**  
   *uint16_t* **Color444(** uint8_t r, uint8_t g, uint8_t b **)**  
-  *uint16_t* **Color888(** uint8_t r, uint8_t g, uint8_t b **)**  
+  *uint16_t* **Color888(** uint8_t r, uint8_t g, uint8_t b **)** 
  *Parameters*: `uint18_t, uint18_t, uint8_t` - red, green and blue color values   
+  *uint16_t* **ColorHSV(** uint8_t hue, uint8_t sat, uint8_t val **)** 
  *Returns*: 16 bits Color565 value        
-Color conversion from Color333, Color444 and Color888 to Color565 value. 
+Color conversion from Color333, Color444, Color888 and HSV to Color565 value. 
 
 * *void* **drawFastVLine(** int16_t x, int16_t y, int16_t h, uint16_t color **)**   
   *void* **drawFastHLine(** int16_t x, int16_t y, int16_t w, uint16_t color **)**  
@@ -224,6 +230,18 @@ The library does provide to users a rich set of predefined matrix patterns. Belo
 * RGB128x64plainS32 - 128x64 1/32 scan
 
 Full list of implemented patterns see in `DMD_Panel_Templates.h` file. If you haven't found a suitable pattern for your matrix, please feel free to open an issue using [template](https://github.com/board707/DMD_STM32/issues/new?assignees=&labels=&projects=&template=add-a-new-panel-template.md&title=Add+a+new+panel).
+
+## Appendix B
+### Using dual buffering
+
+Double buffering is a technique used in computer graphics to minimize flickering and tearing when rendering images to a screen. This method utilizes two buffers: one for displaying content and the other for drawing the next frame. Without double buffering, rendering directly to the screen can cause flickering because the frame may be updated in parts. By preparing a complete frame in a back buffer before displaying it, double buffering allows for smooth transitions between frames. The screen is updated only when the entire back buffer is ready. To display the finished buffer on the screen, use the command `swapBuffers(true)`.
+Once again, please pay attention, if `ENABLE_DUAL_BUFFER` mode is true, all screen output commands, such as `drawString()`, output data to the internal buffer. Screen updates only occur when you explicitly issue the `swapBuffers(true)` command.
+Practical use of double buffer is shown in examples:
+* [How to output a fixed text and scroll](quick_start#how-to-output-fixed-text-and-scroll)
+* [How to use a more than one scroll](quick_start#how-to-use-a-more-than-one-scroll)
+
+## Appendix C
+### About color modes
 
 As for the color mode, I recommend choosing `COLOR_4BITS_Packed` mode if you using a STM32F1 based board, and `COLOR_4BITS` for STM32F4 and RP 2040/2350 boards.
 

@@ -118,7 +118,7 @@ Setup the screen:
 #define DISPLAYS_ACROSS 2
 #define DISPLAYS_DOWN 2
 ```
-switch on DUAL BUFFER if needed:
+switch on [dual buffering][dual-buffering] if needed:
 ```cpp
 #define ENABLE_DUAL_BUFFER true
 ```
@@ -195,7 +195,7 @@ Setup the screen:
 #define DISPLAYS_ACROSS 2
 #define DISPLAYS_DOWN 2
 ```
-switch on DUAL BUFFER if needed:
+switch on [dual buffering][dual-buffering] if needed:
 ```cpp
 #define ENABLE_DUAL_BUFFER true
 ```
@@ -217,6 +217,31 @@ dmd.init()
 somewhere in `setup()`. 
 
 Congratulations! Setup is complete. See the "Use cases" section and example directory to view how to work with DMD Led panels in your code. 
+
+### Notes about using SPWM driver classes
+
+In general, working with panels with a SPWM drivers is similar to working with other RGB panels, with the exception of some features described below.
+
+#### Dual buffering
+
+SPWM drivers have built-in memory, which acts as a second buffer in [dual-buffer][dual-buffering] mode. Therefore, all SPWM driver classes always operate in dual-buffer mode, regardless of the value of `ENABLE_DUAL_BUFFER` switch in the class constructor. The value of the switch is ignored during initialization and left there for compatibility purposes only.
+Note as with dual-buffer mode explicitly enabled, when working with SPWM drivers, display output occurs on the screen only after the command `swapBuffers(true)` is issued.
+
+#### Brightness control
+
+The traditional brightness control method using the **OE** input is not applicable to panels with SPWM drivers, as these drivers typically use the **OE** line for external synchronization. Therefore, the `setBrightness()` method does not work for SPWM panels.
+An alternative is brightness control via driver configuration registers. However, this method is not yet implemented.
+The current version of the code uses color bit shifting as a limited replacement of the full brightness control. 
+```cpp
+uint8_t shiftColorBrightnessDown(uint8_t shift)
+```
+To understand how "shifting" brightness control works, let's look at the data loaded into the driver. For each pixel, we must load 16 bits of data, of which, however, only the 14 or 13 least significant bits are used to generate the image.
+The library works with Color444 , meaning we only use 4 bits per color for each pixel.
+We can place these bits in the most significant bits of the pixel, which will maximize the brightness. This corresponds to the zero parameter of the method. By shifting the bits to the right, we reduce the brightness without losing color depth. Increasing the shift parameter by 1 corresponds to a halving of the brightness.
+
+<img src="img/bit_shift_brightness.jpg" align="center" > </img>
+
+The number of shift levels is limited by the processing algorithm and depends on the driver model; it varies from 4 to 8 on different drivers. If you set a method parameter that is significantly greater than the maximum shift, the brightness will be set to the minimum, and the returned value will contain the maximum possible shift for the driver.
  
  
 ## Examples
@@ -510,6 +535,7 @@ void loop() {
 [releases]: https://github.com/board707/DMD_STM32/releases
 [new-panel-template]: https://github.com/board707/DMD_STM32/issues/new?assignees=&labels=&projects=&template=add-a-new-panel-template.md&title=Add+a+new+panel
 [patterns]: Reference#appendix-a
+[dual-buffering]: Reference#appendix-b
 [api-reference]: Reference
 [led-drivers]: Led_drivers
 [connections-mono]: https://github.com/board707/DMD_STM32/wiki/Connections---Monochrome
