@@ -176,11 +176,18 @@ Corresponds to library version 1.2.7
 
 * *uint16_t* **Color333(** uint8_t r, uint8_t g, uint8_t b **)**  
   *uint16_t* **Color444(** uint8_t r, uint8_t g, uint8_t b **)**  
-  *uint16_t* **Color888(** uint8_t r, uint8_t g, uint8_t b **)** 
- *Parameters*: `uint18_t, uint18_t, uint8_t` - red, green and blue color values   
-  *uint16_t* **ColorHSV(** uint8_t hue, uint8_t sat, uint8_t val **)** 
+  *uint16_t* **Color888(** uint8_t r, uint8_t g, uint8_t b **)**  
+ *Parameters*: `uint8_t, uint8_t, uint8_t` - red, green and blue color values   
  *Returns*: 16 bits Color565 value        
-Color conversion from Color333, Color444, Color888 and HSV to Color565 value. 
+RGB color conversion from Color333, Color444 and Color888 to Color565 value. 
+
+* *uint16_t* **ColorHSV(** int hue, uint8_t sat, uint8_t val **)**  
+ *Parameters*: `int, uint8_t, uint8_t`  
+  - hue - color type (hue) - 0-360 range
+  - sat - saturation, 0-255
+  - val - value or lightness, 0-255    
+ *Returns*: 16 bits RGB Color565 value           
+Color conversion from HSV color scheme to RGB Color565 value. 
 
 * *void* **drawFastVLine(** int16_t x, int16_t y, int16_t h, uint16_t color **)**   
   *void* **drawFastHLine(** int16_t x, int16_t y, int16_t w, uint16_t color **)**  
@@ -235,7 +242,9 @@ Full list of implemented patterns see in `DMD_Panel_Templates.h` file. If you ha
 ### Using dual buffering
 
 Double buffering is a technique used in computer graphics to minimize flickering and tearing when rendering images to a screen. This method utilizes two buffers: one for displaying content and the other for drawing the next frame. Without double buffering, rendering directly to the screen can cause flickering because the frame may be updated in parts. By preparing a complete frame in a back buffer before displaying it, double buffering allows for smooth transitions between frames. The screen is updated only when the entire back buffer is ready. To display the finished buffer on the screen, use the command `swapBuffers(true)`.
+
 Once again, please pay attention, if `ENABLE_DUAL_BUFFER` mode is true, all screen output commands, such as `drawString()`, output data to the internal buffer. Screen updates only occur when you explicitly issue the `swapBuffers(true)` command.
+
 Practical use of double buffer is shown in examples:
 * [How to output a fixed text and scroll](quick_start#how-to-output-fixed-text-and-scroll)
 * [How to use a more than one scroll](quick_start#how-to-use-a-more-than-one-scroll)
