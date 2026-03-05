@@ -227,7 +227,7 @@ In general, working with panels with a SPWM drivers is similar to working with o
 
 SPWM drivers have built-in memory, which acts as a second buffer in [dual-buffer][dual-buffering] mode. Therefore, all SPWM driver classes always operate in dual-buffer mode, regardless of the value of `ENABLE_DUAL_BUFFER` switch in the class constructor. The value of the switch is ignored during initialization and left there for compatibility purposes only.
 
-> As with dual-buffer mode explicitly enabled, when working with SPWM drivers, display output occurs on the screen only after the command `swapBuffers(true)` is issued.
+As with dual-buffer mode explicitly enabled, when working with SPWM drivers, display output occurs on the screen only after the command `swapBuffers(true)` is issued.
 
 #### Brightness control
 
