@@ -8,6 +8,7 @@
 * [How to start](#how-to-start)
   * [Using Monochrome panels](#using-monochrome-panels)
   * [Using RGB panels](#using-rgb-panels)
+  * [Notes about using SPWM driver classes](#notes-about-using-spwm-driver-classes)
 * [Examples](#examples)
   * [How to output a static text](#how-to-output-a-static-text)
   * [How to output a multi-color text](#how-to-output-a-multi-color-text)
