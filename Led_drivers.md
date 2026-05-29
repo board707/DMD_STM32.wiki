@@ -36,6 +36,7 @@
 | DP3246  |  dual latch/config  | [Depuw][Depuw]  | yes  | ![][s1] | - | [rpi-rgb-ledmatrix discourse group](https://rpi-rgb-led-matrix.discourse.group/t/qiangli-q2-5-128x64-output-is-white-bars/1187) | 
 | DP3153  | S-PWM | [Depuw][Depuw] | yes | ![][s0]  | - | [rpi-rgb-ledmatrix discourse group](https://rpi-rgb-led-matrix.discourse.group/t/qiangli-32x32-p6-panel-with-dp3153s-dp32020a-b-no-output-on-rp2040/1191) |
 | DP3264  | S-PWM | [Depuw][Depuw] | yes | ![][s7] |  DMD_SPWM | my 128x64/s16 panel |
+| DP3265  | S-PWM | [Depuw][Depuw] | yes | ![][s7] |  DMD_SPWM | limited support as DP3264, see [issue 201](https://github.com/board707/DMD_STM32/issues/201) |
 | DP3364  | S-PWM | [Depuw][Depuw] | yes | ![][s0]  | - | [issue 91](https://github.com/board707/DMD_STM32/issues/91) |
 | ICND1065   |   S-PWM  | [Chipone][Chipone]   | - | ![][s7] |  DMD_SPWM | [PR 199](https://github.com/board707/DMD_STM32/pull/199) | 
 | ICND2037   |   standard  | [Chipone][Chipone]  | yes  | ![][s6] | DMD_RGB | Foxjone 64x32/s8 panel |   
