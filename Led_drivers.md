@@ -61,11 +61,13 @@
 | FM6047 | dual latch/config | Fuman | yes | ![][s5] | ? | [ESP32-HUB75-MatrixPanel-DMA/issues/836](https://github.com/mrfaptastic/ESP32-HUB75-MatrixPanel-DMA/issues/836) |
 | FM6124 | standard | Fuman | yes | ![][s6] | DMD_RGB | my 64x64/s32 panel | 
 | FM6126 | dual latch/config | Fuman | yes | ![][s6] | DMD_FM6126 | my 64x32/s16 FM6126 panel |
-| FM6353 | s-PWM | Fuman | yes | ![][s7] |  DMD_SPWM | my 128x64/s32 FM6353 panel |
-| FM6363 | s-PWM | Fuman | yes | ![][s7] |  DMD_SPWM | my 64x32/s16 FM6363 panel |
-| FM6373 | s-PWM | Fuman | yes | ![][s7] |  DMD_SPWM | my 64x32/s8 FM6373 panel |
-| SC6616 | standard | Silan | yes | ![][s6] | DMD_RGB | my 64x32/s16 SC6616s panel |
-| MY9868 | standard | My-Semi | yes | ![][s5] | DMD_RGB | [ESP32-HUB75-MatrixPanel-DMA/issues/835](https://github.com/mrfaptastic/ESP32-HUB75-MatrixPanel-DMA/issues/835) |
+| FM6353 | s-PWM | Fuman | - | ![][s7] |  DMD_SPWM | my 128x64/s32 FM6353 panel |
+| FM6363 | s-PWM | Fuman | - | ![][s7] |  DMD_SPWM | my 64x32/s16 FM6363 panel |
+| FM6373 | s-PWM | Fuman | - | ![][s7] |  DMD_SPWM | my 64x32/s8 FM6373 panel |
+| SC6616 | standard | Silan | - | ![][s6] | DMD_RGB | my 64x32/s16 SC6616s panel |
+| CNS7263 | s-PWM | Zhongke | - | ![][s0] | - | [ESP32-HUB75-MatrixPanel-DMA/discussions/936](https://github.com/mrcodetastic/ESP32-HUB75-MatrixPanel-DMA/discussions/936) |
+| MY9868 | standard | My-Semi | - | ![][s5] | DMD_RGB | [ESP32-HUB75-MatrixPanel-DMA/issues/835](https://github.com/mrfaptastic/ESP32-HUB75-MatrixPanel-DMA/issues/835) |
+
 
 
 ### Legend:
