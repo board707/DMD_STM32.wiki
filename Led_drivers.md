@@ -176,15 +176,16 @@ This section contains names of related chips, found on manufacturer's sites and 
 
 <details>
 <summary>Click here to view</summary>
+[Description (CH)](https://m.isle.org.cn/news/detail/enterprises?lang=zh&id=554)
 
-* [Multiplexers](https://www.ledsic.com.cn/product?2) 
+* Multiplexers 
 
     * Standard:  
       
     * Type 595:  
         3018, 3019
 
-* [LED Drivers](https://www.ledsic.com.cn/product?1)
+* LED Drivers
 
     * Standard:   
        
