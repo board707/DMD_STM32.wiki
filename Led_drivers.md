@@ -84,7 +84,7 @@
 
 This section contains names of related chips, found on manufacturer's sites and generally in the net. The information about the driver's types may not be accurate.
 
-### Chipone
+### Chipone (ICND)
 
 <details>
 <summary>Click here to view</summary>
@@ -106,7 +106,7 @@ This section contains names of related chips, found on manufacturer's sites and 
         1063, 1065, 1069, 2055, 2065, 2069, 2150, 2152, 2153, 2165, 2168, 2169, 3065, 3069
 </details>
 
-### Depuw
+### Depuw (DP)
 
 <details>
 <summary>Click here to view</summary>
@@ -128,7 +128,7 @@ This section contains names of related chips, found on manufacturer's sites and 
         3264, 3265, 3269, 3295, 3299
 </details>
 
-### Fuman
+### Fuman (FM / TC)
 
 <details>
 <summary>Click here to view</summary>
@@ -150,7 +150,7 @@ This section contains names of related chips, found on manufacturer's sites and 
         6353, 6356, 6363, 6555, 6565, 6569
 </details>
 
-### Ledsic
+### Ledsic (LS)
 
 <details>
 <summary>Click here to view</summary>
@@ -170,6 +170,27 @@ This section contains names of related chips, found on manufacturer's sites and 
 
     * PWM:    
         9929, 9930, 9931, 9935, 9936, 9937, 9956
+</details>
+
+### Zhongke Xin IC (CNS)
+
+<details>
+<summary>Click here to view</summary>
+
+* [Multiplexers](https://www.ledsic.com.cn/product?2) 
+
+    * Standard:  
+      
+    * Type 595:  
+        3018, 3019
+
+* [LED Drivers](https://www.ledsic.com.cn/product?1)
+
+    * Standard:   
+       
+
+    * PWM:    
+        7153, 7253, 7263
 </details>
 
 
