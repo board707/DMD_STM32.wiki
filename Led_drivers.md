@@ -176,6 +176,7 @@ This section contains names of related chips, found on manufacturer's sites and 
 
 <details>
 <summary>Click here to view</summary>
+
 [Description (CH)](https://m.isle.org.cn/news/detail/enterprises?lang=zh&id=554)
 
 * Multiplexers 
