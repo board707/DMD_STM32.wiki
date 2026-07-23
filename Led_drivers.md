@@ -113,7 +113,7 @@ This section contains names of related chips, found on manufacturer's sites and 
 <details>
 <summary>Click here to view</summary>
 
-* [Multiplexers](http://www.depuw.com/productlist_50_86.html) 
+* [Multiplexers](http://www.depuw.com/cn/pro/230.html) 
 
     * Type 138:   
         32019
@@ -121,7 +121,7 @@ This section contains names of related chips, found on manufacturer's sites and 
     * Type 595:  
         32020, 32029, 32030
 
-* [LED Drivers](http://www.depuw.com/productlist_50_85.html) 
+* [LED Drivers](http://www.depuw.com/cn/pro/228.html) 
 
     * Standard:  
         3216, 3246, 5124, 5125 
